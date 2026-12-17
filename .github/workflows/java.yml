@@ -1,0 +1,15 @@
+name: SETS checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile
+        run: javac -encoding UTF-8 -d out src/*.java src/*/*.java test/*.java
+      - name: Check booking rules
+        run: java -cp out BookingTest
+      - name: Run the three scenarios
+        run: java -cp out Main
