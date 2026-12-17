@@ -8,8 +8,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Compile
-        run: javac -encoding UTF-8 -d out src/*.java src/*/*.java test/*.java
+        run: javac -encoding UTF-8 -d out Main.java */*.java
       - name: Check booking rules
-        run: java -cp out BookingTest
+        run: java -cp out test.BookingTest
       - name: Run the three scenarios
         run: java -cp out Main

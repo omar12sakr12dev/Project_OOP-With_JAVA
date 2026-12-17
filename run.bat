@@ -13,9 +13,9 @@ if errorlevel 1 (
 )
 :build
 if not exist out mkdir out
-javac -encoding UTF-8 -d out -sourcepath src src\Main.java src\model\*.java src\payment\*.java src\discount\*.java test\BookingTest.java
+javac -encoding UTF-8 -d out -sourcepath . Main.java test\BookingTest.java
 if errorlevel 1 goto failed
-java -cp out BookingTest
+java -cp out test.BookingTest
 if errorlevel 1 goto failed
 java -cp out Main
 if errorlevel 1 goto failed

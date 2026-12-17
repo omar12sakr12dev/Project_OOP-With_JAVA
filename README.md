@@ -1,4 +1,4 @@
-# SETS · Smart Event Ticketing & Reservation System
+# SETS � Smart Event Ticketing & Reservation System
 
 Java console project for the Object-Oriented Programming course at Badr University in Assiut. A customer can combine event tickets, apply a discount, pay, then cancel a refundable purchase. Payments and notifications are simulations. Bookings live in memory for one run.
 
@@ -6,18 +6,20 @@ Java console project for the Object-Oriented Programming course at Badr Universi
 
 Use a JDK (17 or newer recommended) with both `java` and `javac` on PATH. No libraries or build tools are required.
 
-**Windows** — Clone or extract the project, then double-click `run.bat`. It compiles the code, runs the tests and prints the three scenarios. The window stays open for review.
+**Quick start** - From the project root, run `javac Main.java` followed by `java Main`. Keep the package folders beside Main.java.
+
+**Windows** - Clone or extract the project, then double-click `run.bat`. It compiles the code, runs the tests and prints the three scenarios. The window stays open for review.
 
 **Linux / macOS / Git Bash**
 
 ```sh
 mkdir -p out
-javac -encoding UTF-8 -d out src/*.java src/*/*.java test/*.java
-java -cp out BookingTest
+javac -encoding UTF-8 -d out Main.java */*.java
+java -cp out test.BookingTest
 java -cp out Main
 ```
 
-**IntelliJ IDEA** — Open the repository folder, select a JDK and mark `src` as Sources Root and `test` as Test Sources Root. Run [Main](src/Main.java) or [BookingTest](test/BookingTest.java).
+**IntelliJ IDEA** - Open the project folder, select a JDK and mark the project folder as Sources Root. Open [Main.java](Main.java) and run main().
 
 ## Demo and expected results
 
@@ -35,14 +37,14 @@ A second cancellation of B1 or B2 throws `IllegalStateException` before any furt
 
 | Package | Responsibility |
 | --- | --- |
-| [model](src/model) | Event prices, catalog uniqueness, validated input, customers, items and booking state |
-| [discount](src/discount) | No discount, percentage or fixed deduction with a zero floor |
-| [payment](src/payment) | Simulated card, wallet and cash payments |
-| [refund](src/refund) | Full or half of the recorded payment, even if an event price changes |
-| [notification](src/notification) | Console email and SMS addressed to the customer's email or phone |
-| [repository](src/repository) | Save, replace and retrieve bookings by ID using ArrayList |
-| [service](src/service) | Create a booking, add items, select a discount, check out and cancel |
-| [exception](src/exception) | PaymentFailedException and BookingNotFoundException |
+| [model](model) | Event prices, catalog uniqueness, validated input, customers, items and booking state |
+| [discount](discount) | No discount, percentage or fixed deduction with a zero floor |
+| [payment](payment) | Simulated card, wallet and cash payments |
+| [refund](refund) | Full or half of the recorded payment, even if an event price changes |
+| [notification](notification) | Console email and SMS addressed to the customer's email or phone |
+| [repository](repository) | Save, replace and retrieve bookings by ID using ArrayList |
+| [service](service) | Create a booking, add items, select a discount, check out and cancel |
+| [exception](exception) | PaymentFailedException and BookingNotFoundException |
 
 ## OOP and SOLID checklist
 
