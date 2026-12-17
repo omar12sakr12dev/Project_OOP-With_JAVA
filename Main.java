@@ -1,11 +1,11 @@
-import model.*;
-import payment.*;
-import discount.PercentageDiscount;
-import notification.*;
-import refund.*;
-import repository.*;
-import service.BookingService;
-import exception.PaymentFailedException;
+import src.model.*;
+import src.payment.*;
+import src.discount.PercentageDiscount;
+import src.notification.*;
+import src.refund.*;
+import src.repository.*;
+import src.service.BookingService;
+import src.exception.PaymentFailedException;
 
 public class Main {
     public static void main(String[] args) {

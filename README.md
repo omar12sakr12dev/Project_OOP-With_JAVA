@@ -6,7 +6,7 @@ Java console project for the Object-Oriented Programming course at Badr Universi
 
 Use a JDK (17 or newer recommended) with both `java` and `javac` on PATH. No libraries or build tools are required.
 
-**Quick start** - From the project root, run `javac Main.java` followed by `java Main`. Keep the package folders beside Main.java.
+**Quick start** - From the project root, run `javac Main.java` followed by `java Main`. Keep the `src` folder beside `Main.java`.
 
 **Windows** - Clone or extract the project, then double-click `run.bat`. It compiles the code, runs the tests and prints the three scenarios. The window stays open for review.
 
@@ -14,8 +14,8 @@ Use a JDK (17 or newer recommended) with both `java` and `javac` on PATH. No lib
 
 ```sh
 mkdir -p out
-javac -encoding UTF-8 -d out Main.java */*.java
-java -cp out test.BookingTest
+javac -encoding UTF-8 -d out Main.java src/*/*.java
+java -cp out src.test.BookingTest
 java -cp out Main
 ```
 
@@ -37,14 +37,14 @@ A second cancellation of B1 or B2 throws `IllegalStateException` before any furt
 
 | Package | Responsibility |
 | --- | --- |
-| [model](model) | Event prices, catalog uniqueness, validated input, customers, items and booking state |
-| [discount](discount) | No discount, percentage or fixed deduction with a zero floor |
-| [payment](payment) | Simulated card, wallet and cash payments |
-| [refund](refund) | Full or half of the recorded payment, even if an event price changes |
-| [notification](notification) | Console email and SMS addressed to the customer's email or phone |
-| [repository](repository) | Save, replace and retrieve bookings by ID using ArrayList |
-| [service](service) | Create a booking, add items, select a discount, check out and cancel |
-| [exception](exception) | PaymentFailedException and BookingNotFoundException |
+| [model](src/model) | Event prices, catalog uniqueness, validated input, customers, items and booking state |
+| [discount](src/discount) | No discount, percentage or fixed deduction with a zero floor |
+| [payment](src/payment) | Simulated card, wallet and cash payments |
+| [refund](src/refund) | Full or half of the recorded payment, even if an event price changes |
+| [notification](src/notification) | Console email and SMS addressed to the customer's email or phone |
+| [repository](src/repository) | Save, replace and retrieve bookings by ID using ArrayList |
+| [service](src/service) | Create a booking, add items, select a discount, check out and cancel |
+| [exception](src/exception) | PaymentFailedException and BookingNotFoundException |
 
 ## OOP and SOLID checklist
 
@@ -62,6 +62,6 @@ A second cancellation of B1 or B2 throws `IllegalStateException` before any furt
 
 ## Verification
 
-[BookingTest](test/BookingTest.java) runs 19 checks including mixed event types, duplicate codes, invalid fees and cards, retry after a decline, notification counts, duplicate operations and missing IDs. [GitHub Actions](../../actions) compiles the project and runs both entry points on pushes and pull requests.
+[BookingTest](src/test/BookingTest.java) runs 19 checks including mixed event types, duplicate codes, invalid fees and cards, retry after a decline, notification counts, duplicate operations and missing IDs. [GitHub Actions](../../actions) compiles the project and runs both entry points on pushes and pull requests.
 
 The assignment uses double for money. Card validation checks format only. No real transactions, external messages or persistent storage are involved.
