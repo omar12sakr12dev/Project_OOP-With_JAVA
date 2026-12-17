@@ -1,4 +1,4 @@
-# SETS � Smart Event Ticketing & Reservation System
+# SETS · Smart Event Ticketing & Reservation System
 
 Java console project for the Object-Oriented Programming course at Badr University in Assiut. A customer can combine event tickets, apply a discount, pay, then cancel a refundable purchase. Payments and notifications are simulations. Bookings live in memory for one run.
 
@@ -6,9 +6,9 @@ Java console project for the Object-Oriented Programming course at Badr Universi
 
 Use a JDK (17 or newer recommended) with both `java` and `javac` on PATH. No libraries or build tools are required.
 
-**Quick start** - From the project root, run `javac Main.java` followed by `java Main`. Keep the `src` folder beside `Main.java`.
+**Quick start** — From the project root, run `javac Main.java` followed by `java Main`. Keep the `src` folder beside `Main.java`.
 
-**Windows** - Clone or extract the project, then double-click `run.bat`. It compiles the code, runs the tests and prints the three scenarios. The window stays open for review.
+**Windows** — Clone or extract the project, then double-click `run.bat`. It compiles the code, runs the tests and prints the three scenarios. The window stays open for review.
 
 **Linux / macOS / Git Bash**
 
@@ -19,7 +19,7 @@ java -cp out src.test.BookingTest
 java -cp out Main
 ```
 
-**IntelliJ IDEA** - Open the project folder, select a JDK and mark the project folder as Sources Root. Open [Main.java](Main.java) and run main().
+**IntelliJ IDEA** — Open the project folder, select a JDK and mark the project folder as Sources Root. Open [Main.java](Main.java) and run main().
 
 ## Demo and expected results
 
